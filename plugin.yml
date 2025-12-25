@@ -1,0 +1,7 @@
+name: AntiLagPlus
+version: 1.0
+main: me.rain.antilag.Main
+api-version: 1.16
+commands:
+  et-op:
+    description: Internal optimization command.
